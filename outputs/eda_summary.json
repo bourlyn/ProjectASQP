@@ -1,0 +1,468 @@
+{
+  "rest15": {
+    "train": {
+      "num_sentences": 834,
+      "total_quads": 1354,
+      "avg_quads_per_sentence": 1.62,
+      "word_length": {
+        "min": 2,
+        "max": 52,
+        "avg": 13.84
+      },
+      "sentiment_distribution": {
+        "positive": 1005,
+        "neutral": 34,
+        "negative": 315
+      },
+      "null_aspect_count": 272,
+      "null_aspect_ratio_pct": 20.09,
+      "top_categories": {
+        "food quality": 502,
+        "service general": 241,
+        "restaurant general": 194,
+        "ambience general": 157,
+        "food style_options": 66,
+        "food prices": 41,
+        "restaurant miscellaneous": 40,
+        "restaurant prices": 37,
+        "drinks quality": 27,
+        "drinks style_options": 21
+      },
+      "sample_rows": [
+        {
+          "sentence": "The wait here is long for dim sum , but if you do n't like sharing tables or if the typical raucous dim sum atmosphere is not your gig , this is a sleek ( for Chinatown ) alternative .",
+          "word_count": 40,
+          "quad_count": 3,
+          "quads": [
+            [
+              "wait",
+              "service general",
+              "negative",
+              "long"
+            ],
+            [
+              "atmosphere",
+              "ambience general",
+              "negative",
+              "raucous"
+            ],
+            [
+              "NULL",
+              "restaurant miscellaneous",
+              "negative",
+              "sleek"
+            ]
+          ]
+        },
+        {
+          "sentence": "Just because it 's cheap does NOT mean the portions are small or the food is nasty , IT IS GREAT !",
+          "word_count": 22,
+          "quad_count": 2,
+          "quads": [
+            [
+              "food",
+              "food quality",
+              "positive",
+              "GREAT"
+            ],
+            [
+              "NULL",
+              "restaurant prices",
+              "positive",
+              "cheap"
+            ]
+          ]
+        },
+        {
+          "sentence": "Food is excellent .",
+          "word_count": 4,
+          "quad_count": 1,
+          "quads": [
+            [
+              "Food",
+              "food quality",
+              "positive",
+              "excellent"
+            ]
+          ]
+        }
+      ]
+    },
+    "dev": {
+      "num_sentences": 209,
+      "total_quads": 347,
+      "avg_quads_per_sentence": 1.66,
+      "word_length": {
+        "min": 3,
+        "max": 70,
+        "avg": 15.17
+      },
+      "sentiment_distribution": {
+        "positive": 252,
+        "neutral": 14,
+        "negative": 81
+      },
+      "null_aspect_count": 60,
+      "null_aspect_ratio_pct": 17.29,
+      "top_categories": {
+        "food quality": 115,
+        "ambience general": 54,
+        "service general": 50,
+        "restaurant general": 49,
+        "food style_options": 25,
+        "restaurant miscellaneous": 15,
+        "food prices": 10,
+        "restaurant prices": 8,
+        "drinks quality": 7,
+        "drinks style_options": 6
+      },
+      "sample_rows": [
+        {
+          "sentence": "The ambience was so fun , and the prices were great , on top of the fact that the food was really tasty .",
+          "word_count": 24,
+          "quad_count": 3,
+          "quads": [
+            [
+              "ambience",
+              "ambience general",
+              "positive",
+              "fun"
+            ],
+            [
+              "NULL",
+              "restaurant prices",
+              "positive",
+              "great"
+            ],
+            [
+              "food",
+              "food quality",
+              "positive",
+              "tasty"
+            ]
+          ]
+        },
+        {
+          "sentence": "Eating in , the atmosphere saves it , but at your desk , it 's a very disappointing experience .",
+          "word_count": 20,
+          "quad_count": 2,
+          "quads": [
+            [
+              "atmosphere",
+              "ambience general",
+              "positive",
+              "saves"
+            ],
+            [
+              "NULL",
+              "restaurant general",
+              "negative",
+              "disappointing"
+            ]
+          ]
+        },
+        {
+          "sentence": "keep up the good work .",
+          "word_count": 6,
+          "quad_count": 1,
+          "quads": [
+            [
+              "NULL",
+              "restaurant general",
+              "positive",
+              "good"
+            ]
+          ]
+        }
+      ]
+    },
+    "test": {
+      "num_sentences": 537,
+      "total_quads": 795,
+      "avg_quads_per_sentence": 1.48,
+      "word_length": {
+        "min": 1,
+        "max": 64,
+        "avg": 15.22
+      },
+      "sentiment_distribution": {
+        "positive": 453,
+        "neutral": 37,
+        "negative": 305
+      },
+      "null_aspect_count": 218,
+      "null_aspect_ratio_pct": 27.42,
+      "top_categories": {
+        "food quality": 270,
+        "service general": 162,
+        "restaurant general": 134,
+        "ambience general": 70,
+        "food style_options": 36,
+        "restaurant miscellaneous": 32,
+        "restaurant prices": 31,
+        "food prices": 30,
+        "drinks quality": 13,
+        "location general": 7
+      },
+      "sample_rows": [
+        {
+          "sentence": "Gross food – Wow -",
+          "word_count": 5,
+          "quad_count": 1,
+          "quads": [
+            [
+              "food",
+              "food quality",
+              "negative",
+              "Gross"
+            ]
+          ]
+        },
+        {
+          "sentence": "its alright",
+          "word_count": 2,
+          "quad_count": 1,
+          "quads": [
+            [
+              "NULL",
+              "restaurant general",
+              "neutral",
+              "alright"
+            ]
+          ]
+        },
+        {
+          "sentence": "Great place to relax and enjoy your dinner",
+          "word_count": 8,
+          "quad_count": 1,
+          "quads": [
+            [
+              "place",
+              "ambience general",
+              "positive",
+              "Great"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "rest16": {
+    "train": {
+      "num_sentences": 1264,
+      "total_quads": 1989,
+      "avg_quads_per_sentence": 1.57,
+      "word_length": {
+        "min": 1,
+        "max": 70,
+        "avg": 14.54
+      },
+      "sentiment_distribution": {
+        "positive": 1369,
+        "neutral": 62,
+        "negative": 558
+      },
+      "null_aspect_count": 446,
+      "null_aspect_ratio_pct": 22.42,
+      "top_categories": {
+        "food quality": 693,
+        "service general": 356,
+        "restaurant general": 308,
+        "ambience general": 222,
+        "food style_options": 97,
+        "restaurant miscellaneous": 81,
+        "food prices": 62,
+        "restaurant prices": 61,
+        "drinks quality": 40,
+        "drinks style_options": 30
+      },
+      "sample_rows": [
+        {
+          "sentence": "We have gone for dinner only a few times but the same great quality and service is given .",
+          "word_count": 19,
+          "quad_count": 2,
+          "quads": [
+            [
+              "service",
+              "service general",
+              "positive",
+              "great"
+            ],
+            [
+              "dinner",
+              "food quality",
+              "positive",
+              "great quality"
+            ]
+          ]
+        },
+        {
+          "sentence": "Its dark , and cozy . . there is always jazz music playing when we go .",
+          "word_count": 17,
+          "quad_count": 1,
+          "quads": [
+            [
+              "NULL",
+              "ambience general",
+              "positive",
+              "cozy"
+            ]
+          ]
+        },
+        {
+          "sentence": "This place has great indian chinese food .",
+          "word_count": 8,
+          "quad_count": 1,
+          "quads": [
+            [
+              "indian chinese food",
+              "food quality",
+              "positive",
+              "great"
+            ]
+          ]
+        }
+      ]
+    },
+    "dev": {
+      "num_sentences": 316,
+      "total_quads": 507,
+      "avg_quads_per_sentence": 1.6,
+      "word_length": {
+        "min": 1,
+        "max": 52,
+        "avg": 14.28
+      },
+      "sentiment_distribution": {
+        "positive": 341,
+        "neutral": 23,
+        "negative": 143
+      },
+      "null_aspect_count": 104,
+      "null_aspect_ratio_pct": 20.51,
+      "top_categories": {
+        "food quality": 194,
+        "service general": 97,
+        "restaurant general": 69,
+        "ambience general": 59,
+        "food style_options": 30,
+        "food prices": 19,
+        "restaurant prices": 15,
+        "drinks quality": 7,
+        "restaurant miscellaneous": 6,
+        "location general": 4
+      },
+      "sample_rows": [
+        {
+          "sentence": "I asked for a menu and the same waitress looked at my like I was insane .",
+          "word_count": 17,
+          "quad_count": 1,
+          "quads": [
+            [
+              "waitress",
+              "service general",
+              "negative",
+              "insane"
+            ]
+          ]
+        },
+        {
+          "sentence": "The owner truly caters to all your needs .",
+          "word_count": 9,
+          "quad_count": 1,
+          "quads": [
+            [
+              "owner",
+              "service general",
+              "positive",
+              "caters to all your needs"
+            ]
+          ]
+        },
+        {
+          "sentence": "I 'm a friendly person , so I wouldn 't mind had she not been so nasty and gotten so personal .",
+          "word_count": 22,
+          "quad_count": 1,
+          "quads": [
+            [
+              "NULL",
+              "service general",
+              "negative",
+              "nasty"
+            ]
+          ]
+        }
+      ]
+    },
+    "test": {
+      "num_sentences": 544,
+      "total_quads": 799,
+      "avg_quads_per_sentence": 1.47,
+      "word_length": {
+        "min": 1,
+        "max": 78,
+        "avg": 14.55
+      },
+      "sentiment_distribution": {
+        "positive": 583,
+        "neutral": 40,
+        "negative": 176
+      },
+      "null_aspect_count": 179,
+      "null_aspect_ratio_pct": 22.4,
+      "top_categories": {
+        "food quality": 293,
+        "service general": 129,
+        "restaurant general": 127,
+        "ambience general": 74,
+        "food style_options": 54,
+        "restaurant miscellaneous": 31,
+        "food prices": 21,
+        "drinks quality": 21,
+        "restaurant prices": 20,
+        "drinks style_options": 13
+      },
+      "sample_rows": [
+        {
+          "sentence": "I waited for 10-15 minutes for service ordered a beer & was never served again .",
+          "word_count": 16,
+          "quad_count": 1,
+          "quads": [
+            [
+              "service",
+              "service general",
+              "negative",
+              "never served again"
+            ]
+          ]
+        },
+        {
+          "sentence": "The ambiance was a peaceful and relaxing break amongst all the kids running around in Downtown Disney .",
+          "word_count": 18,
+          "quad_count": 1,
+          "quads": [
+            [
+              "ambiance",
+              "ambience general",
+              "positive",
+              "peaceful"
+            ]
+          ]
+        },
+        {
+          "sentence": "hidden little jem",
+          "word_count": 3,
+          "quad_count": 1,
+          "quads": [
+            [
+              "NULL",
+              "restaurant general",
+              "positive",
+              "hidden"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
