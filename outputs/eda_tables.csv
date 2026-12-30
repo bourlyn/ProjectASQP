@@ -1,7 +1,0 @@
-dataset,split,sentences,total_quads,avg_words,min_words,max_words,pos,neu,neg,null_aspect_pct
-rest15,train,834,1354,13.84,2,52,1005,34,315,20.09
-rest15,dev,209,347,15.17,3,70,252,14,81,17.29
-rest15,test,537,795,15.22,1,64,453,37,305,27.42
-rest16,train,1264,1989,14.54,1,70,1369,62,558,22.42
-rest16,dev,316,507,14.28,1,52,341,23,143,20.51
-rest16,test,544,799,14.55,1,78,583,40,176,22.4
